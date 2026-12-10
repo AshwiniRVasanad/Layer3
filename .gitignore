@@ -1,0 +1,29 @@
+.env
+token.json
+client_secret.json
+__pycache__/
+*.pyc
+.venv/
+results/*.json
+data/contacts.json
+
+*.pre_quarantine_fix
+*.pre_security_backup
+
+# Credentials and local backups
+.env.*
+!.env.example
+token*.json
+*.backup
+*.bak
+*.whatsapp-backup
+
+# Obsolete Layer 3 backups
+/backend/layer3_old_backup.py
+/backend/layer3_pre_modular.py
+
+# Local integration diagnostic scripts
+/check_email_read.py
+/check_gmail.py
+/check_gmail_agent.py
+/check_zora_providers.py
